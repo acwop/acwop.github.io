@@ -1,6 +1,3 @@
-# build output: rebuilt by `python build.py` (or by the GitHub Action)
-dist/
-dist-*/
 
 # local tooling
 __pycache__/
