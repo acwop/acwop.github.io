@@ -1,0 +1,19 @@
+.lab[data-lab="8.3"] .f83-fs { border: 0; padding: 0; margin: 0 0 var(--s-3); min-width: 0; }
+.lab[data-lab="8.3"] .f83-fs legend { padding: 0; }
+.lab[data-lab="8.3"] .f83-opt { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; margin-right: var(--s-4); cursor: pointer; }
+.lab[data-lab="8.3"] .f83-opt input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0; }
+.lab[data-lab="8.3"] .f83-summary { font-weight: 600; margin: 0 0 var(--s-3); }
+.lab[data-lab="8.3"] .f83-scalenote { font: 400 var(--t-mono)/1.5 var(--mono); color: var(--muted); margin: 0 0 var(--s-1); }
+.lab[data-lab="8.3"] .f83-axis { position: relative; height: 18px; border-bottom: 1px solid var(--rule); margin: 0 0 var(--s-2); }
+.lab[data-lab="8.3"] .f83-tick { position: absolute; bottom: 2px; transform: translateX(-50%); font: 400 var(--t-micro)/1 var(--mono); color: var(--muted); }
+.lab[data-lab="8.3"] .f83-row { margin: 0 0 var(--s-4); padding-bottom: var(--s-3); border-bottom: 1px solid var(--hair); }
+.lab[data-lab="8.3"] .f83-head { margin: 0 0 var(--s-1); }
+.lab[data-lab="8.3"] .f83-track { position: relative; height: 18px; border-left: 1px solid var(--hair); border-right: 1px solid var(--hair); border-bottom: 1px solid var(--rule); margin: 0 0 var(--s-2); }
+.lab[data-lab="8.3"] .f83-mark { position: absolute; top: 1px; width: 14px; height: 14px; margin-left: -7px; background: var(--ink); border: 2px solid var(--paper); box-sizing: border-box; outline: 1px solid var(--ink); }
+.lab[data-lab="8.3"] .f83-whisker { position: absolute; top: 8px; height: 2px; background: var(--ink); }
+.lab[data-lab="8.3"] .f83-tags { font: 400 var(--t-mono)/1.5 var(--mono); color: var(--muted); margin: 0 0 var(--s-1); overflow-wrap: anywhere; }
+.lab[data-lab="8.3"] .f83-note { margin: 0; font-size: 0.9375rem; }
+.lab[data-lab="8.3"] .f83-why { border-left: 3px solid var(--rule); background: var(--tint); padding: var(--s-3) var(--s-4); margin: 0 0 var(--s-4); }
+.lab[data-lab="8.3"] .f83-why[hidden] { display: none; }
+.lab[data-lab="8.3"] .f83-ctx, .lab[data-lab="8.3"] .f83-progress { font-size: 0.9375rem; }
+.lab[data-lab="8.3"] .f83-progress { font-family: var(--mono); font-size: var(--t-mono); color: var(--muted); }

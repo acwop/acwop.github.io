@@ -1,0 +1,26 @@
+.lab[data-lab="3.1"] { --tk0: #F6D5C2; --tk1: #CBE5D4; --tk2: #CFDDF2; --tk3: #F1E4A8; }
+@media (prefers-color-scheme: dark) {
+  .lab[data-lab="3.1"] { --tk0: #5E3420; --tk1: #1F4C37; --tk2: #28405F; --tk3: #574A19; }
+}
+.lab[data-lab="3.1"] .tk-note { font-size: 0.9375rem; color: var(--muted); margin: 0 0 var(--s-4); }
+.lab[data-lab="3.1"] .tk-note b { color: var(--ink); }
+.lab[data-lab="3.1"] .tk-entry { flex-wrap: nowrap; align-items: stretch; }
+.lab[data-lab="3.1"] .tk-input { flex: 1 1 auto; min-width: 0; font-family: var(--mono) !important; font-size: 0.9375rem !important; }
+.lab[data-lab="3.1"] .tk-out { margin: var(--s-4) 0 var(--s-3); }
+.lab[data-lab="3.1"] .tk-chips { list-style: none; margin: 0 0 var(--s-4); padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.lab[data-lab="3.1"] .tk-chip { position: relative; margin: 0; padding: 6px 10px 6px 8px; font: 400 0.9375rem/1.2 var(--mono); color: var(--ink); border: 2px solid var(--ink); min-height: 32px; display: inline-flex; align-items: center; white-space: pre; border-radius: 0; }
+.lab[data-lab="3.1"] .tk-s0 { background: var(--tk0); border-style: solid; }
+.lab[data-lab="3.1"] .tk-s1 { background: var(--tk1); border-style: dashed; }
+.lab[data-lab="3.1"] .tk-s2 { background: var(--tk2); border-style: dotted; }
+.lab[data-lab="3.1"] .tk-s3 { background: var(--tk3); border-style: double; border-width: 4px; padding: 4px 8px 4px 6px; }
+.lab[data-lab="3.1"] .tk-byte { font-weight: 600; }
+.lab[data-lab="3.1"] .tk-num { font: 600 0.625rem/1 var(--mono); margin-left: 6px; align-self: flex-start; color: var(--ink); vertical-align: baseline; position: static; }
+.lab[data-lab="3.1"] .tk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.lab[data-lab="3.1"] .tk-stats { display: flex; flex-wrap: wrap; gap: var(--s-5); margin: 0 0 var(--s-3); }
+.lab[data-lab="3.1"] .tk-stat strong { font: 600 1.5rem/1.2 var(--mono); display: block; }
+.lab[data-lab="3.1"] .tk-split-list { margin: 0 0 var(--s-3); padding-left: var(--s-5); font: 400 0.875rem/1.6 var(--mono); }
+.lab[data-lab="3.1"] .tk-bytes { font-size: 0.9375rem; margin: 0 0 var(--s-3); }
+.lab[data-lab="3.1"] .tk-plain summary { cursor: pointer; font: 400 var(--t-mono)/1.5 var(--mono); min-height: 44px; display: flex; align-items: center; }
+.lab[data-lab="3.1"] .tk-plaintext { font: 400 0.875rem/1.6 var(--mono); overflow-wrap: anywhere; margin: 0 0 var(--s-3); }
+.lab[data-lab="3.1"] .tk-legend { font-size: 0.875rem; color: var(--muted); margin: 0 0 var(--s-3); }
+.lab[data-lab="3.1"] .tk-prog { font: 600 var(--t-mono)/1.6 var(--mono); margin: 0; }

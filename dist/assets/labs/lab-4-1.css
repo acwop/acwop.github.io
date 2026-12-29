@@ -1,0 +1,12 @@
+.lab[data-lab="4.1"] .p41-list { list-style: none; margin: var(--s-4) 0 0; padding: 0; }
+.lab[data-lab="4.1"] .p41-list > li { margin: 0; padding: 0; }
+.lab[data-lab="4.1"] .p41-item { border: 0; border-top: 1px solid var(--hair); margin: 0; padding: var(--s-4) 0; min-width: 0; }
+.lab[data-lab="4.1"] .p41-item legend { font: 600 var(--t-micro)/1.2 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 0; }
+.lab[data-lab="4.1"] .p41-scn { margin: var(--s-2) 0 var(--s-3); font-weight: 600; }
+.lab[data-lab="4.1"] .p41-field { flex: 1 1 14rem; min-width: 0; }
+.lab[data-lab="4.1"] .p41-field select { width: 100%; }
+.lab[data-lab="4.1"] .p41-status { margin: 0; }
+.lab[data-lab="4.1"] .p41-fb { background: var(--tint); border-left: 3px solid var(--rule); padding: var(--s-3) var(--s-4); margin-top: var(--s-3); }
+.lab[data-lab="4.1"] .p41-fb[hidden] { display: none; }
+.lab[data-lab="4.1"] .p41-fb p { margin: 0 0 var(--s-2); font-size: 1rem; }
+.lab[data-lab="4.1"] .p41-fb p:last-child { margin-bottom: 0; }

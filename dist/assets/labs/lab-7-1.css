@@ -1,0 +1,21 @@
+.lab[data-lab="7.1"] .h71-note { color: var(--muted); font-size: 0.9375rem; }
+.lab[data-lab="7.1"] .h71-progress { font: 400 var(--t-mono)/1.5 var(--mono); color: var(--muted); margin: 0 0 var(--s-3); }
+.lab[data-lab="7.1"] .h71-ans { border-top: 3px solid var(--ink); padding-top: var(--s-3); margin-top: var(--s-5); }
+.lab[data-lab="7.1"] .h71-q { margin: 0 0 var(--s-3); }
+.lab[data-lab="7.1"] .h71-sents { list-style: none; margin: 0 0 var(--s-3); padding: 0; }
+.lab[data-lab="7.1"] .h71-s { margin: 0 0 var(--s-2); padding: 0; }
+.lab[data-lab="7.1"] .h71-sent { display: block; width: 100%; height: auto; text-align: left; font: 400 1rem/1.55 var(--sans); padding: var(--s-2) var(--s-3); white-space: normal; border-color: var(--rule); }
+.lab[data-lab="7.1"] .h71-sent[aria-pressed="true"] { border-width: 3px; padding: calc(var(--s-2) - 2px) calc(var(--s-3) - 2px); }
+.lab[data-lab="7.1"] .h71-sent[aria-pressed="true"]::before { content: "MARKED WRONG \2022  "; font: 600 var(--t-micro)/1.2 var(--mono); letter-spacing: 0.08em; }
+.lab[data-lab="7.1"] .h71-sent[disabled] { color: var(--ink); opacity: 1; cursor: default; }
+.lab[data-lab="7.1"] .h71-fb { border-left: 3px solid var(--rule); background: var(--tint); padding: var(--s-2) var(--s-3); margin-top: 2px; font-size: 0.9375rem; line-height: 1.55; }
+.lab[data-lab="7.1"] .h71-fb[hidden] { display: none; }
+.lab[data-lab="7.1"] .is-err .h71-fb { border-left-color: var(--accent); }
+.lab[data-lab="7.1"] .is-ok .h71-fb { border-left-color: var(--ok); }
+.lab[data-lab="7.1"] .h71-tag { font: 600 var(--t-micro)/1.2 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; margin-right: var(--s-2); }
+.lab[data-lab="7.1"] .is-err .h71-tag { color: var(--accent); }
+.lab[data-lab="7.1"] .is-ok .h71-tag { color: var(--ok); }
+.lab[data-lab="7.1"] .h71-sum { font-weight: 600; }
+.lab[data-lab="7.1"] .h71-sum[hidden], .lab[data-lab="7.1"] .h71-final[hidden] { display: none; }
+.lab[data-lab="7.1"] .h71-final { border-top: 3px solid var(--ink); margin-top: var(--s-5); padding-top: var(--s-3); }
+.lab[data-lab="7.1"] .h71-score { font-weight: 600; font-size: 1.125rem; }

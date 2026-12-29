@@ -1,0 +1,12 @@
+.lab[data-lab="5.2"] .p52-log { border-top: 1px solid var(--hair); margin: var(--s-3) 0 var(--s-4); }
+.lab[data-lab="5.2"] .p52-turn { padding: var(--s-3) 0; border-bottom: 1px solid var(--hair); }
+.lab[data-lab="5.2"] .p52-turn .lab-label { margin-bottom: var(--s-1); }
+.lab[data-lab="5.2"] .p52-you { padding-left: var(--s-4); border-left: 3px solid var(--ink); }
+.lab[data-lab="5.2"] .p52-bot { padding-left: var(--s-4); border-left: 3px solid var(--rule); }
+.lab[data-lab="5.2"] .p52-text { margin: 0; white-space: pre-wrap; font-size: 1rem; }
+.lab[data-lab="5.2"] .p52-note { margin: var(--s-2) 0 0; font-size: 0.9375rem; color: var(--muted); }
+.lab[data-lab="5.2"] .p52-opts { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-3); }
+.lab[data-lab="5.2"] .p52-end { margin: 0; color: var(--muted); }
+.lab[data-lab="5.2"] .p52-prog { margin: 0; }
+.lab[data-lab="5.2"] .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.lab[data-lab="5.2"] .p52-mono .p52-text { font: 400 var(--t-mono)/1.6 var(--mono); white-space: pre; overflow-x: auto; }
