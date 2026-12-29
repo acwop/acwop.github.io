@@ -1,0 +1,6 @@
+.lab[data-lab="1.1"] .l11-rules { border: 0; margin: 0 0 var(--s-3); padding: 0; min-width: 0; }
+.lab[data-lab="1.1"] .l11-rules legend { padding: 0; margin-bottom: var(--s-3); font-size: 0.9375rem; }
+.lab[data-lab="1.1"] .l11-rules .lab-row { margin-bottom: var(--s-2); }
+.lab[data-lab="1.1"] .l11-rules .lab-label { margin: 0; min-width: 12.5rem; }
+.lab[data-lab="1.1"] .l11-rules input[type="text"] { flex: 1 1 14rem; min-width: 0; }
+.lab[data-lab="1.1"] td, .lab[data-lab="1.1"] th { vertical-align: top; }

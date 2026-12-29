@@ -1,0 +1,9 @@
+.lab[data-lab="9.3"] .s93-fs { border: 0; padding: 0; margin: 0 0 var(--s-4); min-width: 0; }
+.lab[data-lab="9.3"] .s93-fs legend { padding: 0; margin-bottom: var(--s-1); }
+.lab[data-lab="9.3"] .s93-opt { display: flex; align-items: flex-start; gap: var(--s-2); min-height: 44px; padding: var(--s-2) 0; cursor: pointer; }
+.lab[data-lab="9.3"] .s93-opt input { width: 20px; height: 20px; accent-color: var(--accent); margin: 2px 0 0; flex: none; }
+.lab[data-lab="9.3"] .s93-field { margin: 0 0 var(--s-4); }
+.lab[data-lab="9.3"] .s93-field input[type="text"], .lab[data-lab="9.3"] .s93-field select, .lab[data-lab="9.3"] .s93-field textarea { width: 100%; }
+.lab[data-lab="9.3"] .s93-hint { margin: 0 0 var(--s-2); font-size: 0.9375rem; color: var(--muted); }
+.lab[data-lab="9.3"] .s93-yes[hidden], .lab[data-lab="9.3"] .s93-out[hidden] { display: none; }
+.lab[data-lab="9.3"] #s93-text { width: 100%; min-height: 10rem; background: var(--tint); }

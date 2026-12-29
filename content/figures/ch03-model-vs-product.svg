@@ -1,0 +1,41 @@
+<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch03-product-t">
+  <title id="fig-ch03-product-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch03-product" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch03-product" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch03-product)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 140 H50" marker-end="url(#ah-ch03-product)"/>
+    <rect x="56" y="30" width="528" height="224" rx="3"/>
+    <path d="M590 140 H632" marker-end="url(#ah-ch03-product)"/>
+    <rect x="76" y="62" width="150" height="44" rx="3" stroke="var(--muted)"/>
+    <rect x="76" y="118" width="150" height="44" rx="3" stroke="var(--muted)"/>
+    <rect x="76" y="174" width="150" height="44" rx="3" stroke="var(--muted)"/>
+    <rect x="414" y="62" width="150" height="44" rx="3" stroke="var(--muted)"/>
+    <rect x="414" y="118" width="150" height="44" rx="3" stroke="var(--muted)"/>
+    <rect x="414" y="174" width="150" height="44" rx="3" stroke="var(--muted)"/>
+    <rect x="256" y="84" width="128" height="104" rx="3" stroke="var(--accent)" stroke-width="3"/>
+    <path d="M232 84 H250 M232 140 H250 M232 196 H250 M390 84 H408 M390 140 H408 M390 196 H408" stroke="var(--muted)" stroke-dasharray="2 5"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none" text-anchor="middle">
+    <text x="320" y="22" font-size="10" letter-spacing="1">THE PRODUCT (WHAT YOU OPEN)</text>
+    <text x="320" y="116" font-size="10" letter-spacing="1" fill="var(--accent)">THE MODEL</text>
+    <text x="320" y="138" font-size="11">predicts the</text>
+    <text x="320" y="153" font-size="11">next token</text>
+    <text x="320" y="170" font-size="11" fill="var(--muted)">(trained numbers)</text>
+    <text x="151" y="81" font-size="11">hidden instructions</text><text x="151" y="96" font-size="11" fill="var(--muted)">(system prompt)</text>
+    <text x="151" y="137" font-size="11">chat history</text><text x="151" y="152" font-size="11" fill="var(--muted)">(context window)</text>
+    <text x="151" y="193" font-size="11">your files</text><text x="151" y="208" font-size="11" fill="var(--muted)">and settings</text>
+    <text x="489" y="81" font-size="11">search and tools</text><text x="489" y="96" font-size="11" fill="var(--muted)">(if switched on)</text>
+    <text x="489" y="137" font-size="11">safety checks</text><text x="489" y="152" font-size="11" fill="var(--muted)">before and after</text>
+    <text x="489" y="193" font-size="11">the interface</text><text x="489" y="208" font-size="11" fill="var(--muted)">buttons, limits</text>
+    <text x="28" y="130" font-size="11">you</text>
+    <text x="611" y="130" font-size="11">answer</text>
+    <text x="320" y="278" font-size="12" fill="var(--muted)">Same model, different product: different behavior.</text>
+  </g>
+</svg>

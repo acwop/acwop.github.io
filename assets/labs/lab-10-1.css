@@ -1,0 +1,23 @@
+/* Lab 10.1 (capstone). Every selector is scoped under the lab. Print rules live in the lab script (injected only while printing). */
+.lab[data-lab="10.1"] .c10-privacy { font-size: 0.9375rem; line-height: 1.55; color: var(--muted); margin: 0 0 var(--s-4); border-left: 3px solid var(--rule); padding-left: var(--s-3); }
+.lab[data-lab="10.1"] .c10-privacy b { color: var(--ink); font-weight: 600; }
+.lab[data-lab="10.1"] .c10-status { list-style: none; margin: 0 0 var(--s-5); padding: 0; font: 400 var(--t-mono)/1.6 var(--mono); border-top: 1px solid var(--hair); }
+.lab[data-lab="10.1"] .c10-status li { padding: var(--s-1) 0; border-bottom: 1px solid var(--hair); margin: 0; }
+.lab[data-lab="10.1"] .c10-status li.ok { color: var(--ok); font-weight: 600; }
+.lab[data-lab="10.1"] .c10-part { border: 0; border-top: 1px solid var(--hair); margin: 0 0 var(--s-5); padding: var(--s-3) 0 0; min-width: 0; }
+.lab[data-lab="10.1"] .c10-part legend { font: 600 1.0625rem/1.4 var(--sans); padding: 0 var(--s-2) 0 0; }
+.lab[data-lab="10.1"] .c10-prompt { margin: 0 0 var(--s-3); font-size: 1rem; line-height: 1.55; }
+.lab[data-lab="10.1"] .c10-line { margin: 0 0 var(--s-4); }
+.lab[data-lab="10.1"] .c10-hint { margin: var(--s-1) 0 0; font: 400 var(--t-mono)/1.5 var(--mono); color: var(--muted); min-height: 1.5em; }
+.lab[data-lab="10.1"] textarea { display: block; }
+.lab[data-lab="10.1"] input[type="text"] { width: 100%; max-width: 24rem; }
+.lab[data-lab="10.1"] .c10-out { margin-top: var(--s-5); }
+.lab[data-lab="10.1"] .c10-out[hidden], .lab[data-lab="10.1"] .c10-fallback[hidden] { display: none; }
+.lab[data-lab="10.1"] .c10-preview { border-top: 3px solid var(--ink); border-bottom: 1px solid var(--hair); padding: var(--s-4) 0; margin-bottom: var(--s-4); }
+.lab[data-lab="10.1"] .c10-doc-title { font: 600 1.5rem/1.2 var(--sans); margin: 0 0 var(--s-1); }
+.lab[data-lab="10.1"] .c10-doc-meta { font: 400 var(--t-mono)/1.5 var(--mono); color: var(--muted); margin: 0 0 var(--s-4); }
+.lab[data-lab="10.1"] .c10-doc-h { font: 600 1.0625rem/1.35 var(--sans); margin: var(--s-5) 0 var(--s-2); }
+.lab[data-lab="10.1"] .c10-doc-p { margin: 0 0 var(--s-2); font-size: 1rem; line-height: 1.6; white-space: pre-wrap; }
+.lab[data-lab="10.1"] .c10-doc-sign { font: 400 var(--t-mono)/1.5 var(--mono); margin: var(--s-5) 0 var(--s-2); }
+.lab[data-lab="10.1"] .c10-doc-foot { font: 400 var(--t-mono)/1.5 var(--mono); color: var(--muted); margin: 0; }
+@media print { .lab[data-lab="10.1"] .c10-part, .lab[data-lab="10.1"] .c10-status { display: none; } }

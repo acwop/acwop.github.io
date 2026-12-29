@@ -1,0 +1,42 @@
+<svg viewBox="0 0 660 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch04-five-t">
+  <title id="fig-ch04-five-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch04-five" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch04-five" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch04-five)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="12" y="104" width="64" height="48" rx="3"/>
+    <path d="M12 118 H76" stroke-dasharray="2 6"/>
+    <path d="M118 176 V110 Q118 84 144 84 Q170 84 170 110 V176"/>
+    <path d="M212 176 V110 Q212 84 238 84 Q264 84 264 110 V176"/>
+    <path d="M306 176 V110 Q306 84 332 84 Q358 84 358 110 V176"/>
+    <path d="M400 176 V110 Q400 84 426 84 Q452 84 452 110 V176"/>
+    <path d="M494 176 V110 Q494 84 520 84 Q546 84 546 110 V176" stroke="var(--accent)"/>
+    <path d="M84 150 H116 M172 150 H210 M266 150 H304 M360 150 H398 M454 150 H492 M548 150 H606" marker-end="url(#ah-ch04-five)" stroke-width="2"/>
+    <path d="M12 176 H648" stroke="var(--muted)" stroke-dasharray="2 7"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none" text-anchor="middle">
+    <text x="44" y="132" font-size="11">a tool</text>
+    <text x="144" y="116" font-size="20" font-weight="600">1</text>
+    <text x="238" y="116" font-size="20" font-weight="600">2</text>
+    <text x="332" y="116" font-size="20" font-weight="600">3</text>
+    <text x="426" y="116" font-size="20" font-weight="600">4</text>
+    <text x="520" y="116" font-size="20" font-weight="600" fill="var(--accent)">5</text>
+    <text x="144" y="202" font-size="12">THE JOB?</text>
+    <text x="238" y="202" font-size="12">MY DATA?</text>
+    <text x="332" y="202" font-size="12">CAN IT CITE?</text>
+    <text x="426" y="202" font-size="12">CAN I CHECK?</text>
+    <text x="520" y="202" font-size="12" fill="var(--accent)">ALLOWED HERE?</text>
+    <text x="144" y="220" font-size="10" fill="var(--muted)">say it in a line</text>
+    <text x="238" y="220" font-size="10" fill="var(--muted)">where it goes</text>
+    <text x="332" y="220" font-size="10" fill="var(--muted)">links to open</text>
+    <text x="426" y="220" font-size="10" fill="var(--muted)">redo or look up</text>
+    <text x="520" y="220" font-size="10" fill="var(--muted)">teacher decides</text>
+    <text x="628" y="136" font-size="11" fill="var(--muted)">use it</text>
+  </g>
+</svg>

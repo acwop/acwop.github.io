@@ -1,0 +1,44 @@
+<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch03-nextword-t">
+  <title id="fig-ch03-nextword-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch03-nextword" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch03-nextword" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch03-nextword)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="14" y="62" width="150" height="80" rx="3"/>
+    <path d="M170 102 H206" marker-end="url(#ah-ch03-nextword)"/>
+    <rect x="212" y="52" width="112" height="100" rx="3"/>
+    <path d="M212 76 H324" stroke-dasharray="2 7"/>
+    <path d="M330 102 H366" marker-end="url(#ah-ch03-nextword)"/>
+    <path d="M440 50 h118 M440 78 h74 M440 106 h50 M440 134 h30 M440 162 h10" stroke-width="12" stroke="var(--muted)" stroke-linecap="butt"/>
+    <path d="M440 50 h118" stroke-width="12" stroke="var(--accent)" stroke-linecap="butt"/>
+    <path d="M498 190 Q498 232 330 232 Q90 232 90 150" stroke="var(--accent)" stroke-dasharray="5 6" marker-end="url(#ah-ch03-nextword)"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="89" y="94" text-anchor="middle" font-size="13">The cat sat</text>
+    <text x="89" y="112" text-anchor="middle" font-size="13">on the</text>
+    <text x="89" y="132" text-anchor="middle" font-size="17" font-weight="600" fill="var(--accent)">???</text>
+    <text x="268" y="70" text-anchor="middle" font-size="10" letter-spacing="1">THE MODEL</text>
+    <text x="268" y="100" text-anchor="middle" font-size="11" fill="var(--muted)">scores every</text>
+    <text x="268" y="114" text-anchor="middle" font-size="11" fill="var(--muted)">possible next</text>
+    <text x="268" y="128" text-anchor="middle" font-size="11" fill="var(--muted)">word</text>
+    <text x="376" y="54" font-size="12">mat</text>
+    <text x="376" y="82" font-size="12">sofa</text>
+    <text x="376" y="110" font-size="12">sill</text>
+    <text x="376" y="138" font-size="12">roof</text>
+    <text x="376" y="166" font-size="12">moon</text>
+    <text x="566" y="54" font-size="12" fill="var(--accent)" font-weight="600">38%</text>
+    <text x="522" y="82" font-size="12" fill="var(--muted)">24%</text>
+    <text x="498" y="110" font-size="12" fill="var(--muted)">16%</text>
+    <text x="478" y="138" font-size="12" fill="var(--muted)">7%</text>
+    <text x="458" y="166" font-size="12" fill="var(--muted)">3%</text>
+    <text x="500" y="36" text-anchor="middle" font-size="10" letter-spacing="1">CHANCE OF EACH WORD</text>
+    <text x="360" y="254" text-anchor="middle" font-size="12" fill="var(--accent)">pick one, add it to the text, ask again</text>
+    <text x="500" y="206" text-anchor="middle" font-size="11" fill="var(--muted)">(invented numbers)</text>
+  </g>
+</svg>

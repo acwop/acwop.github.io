@@ -1,0 +1,38 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch10-paths-t">
+  <title id="fig-ch10-paths-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch10paths" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+    <marker id="ah-ch10paths" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch10paths)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- time axis -->
+    <path d="M48 214 H410" marker-end="url(#ah-ch10paths)"/>
+    <!-- today marker -->
+    <path d="M70 214 V196" stroke="var(--muted)"/>
+    <!-- three possible paths -->
+    <path d="M70 190 C130 150 190 135 260 132 S360 130 400 130"/>
+    <path d="M70 190 C150 160 250 120 400 82"/>
+    <path d="M70 190 C170 170 270 130 330 80 S380 38 400 26"/>
+    <!-- the "we do not know" bracket -->
+    <path d="M410 22 Q420 22 420 32 V122 Q420 132 410 132" stroke="var(--muted)" stroke-dasharray="2 6"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="70" y="238" text-anchor="middle" font-size="12">2026</text>
+    <text x="400" y="238" text-anchor="middle" font-size="12">2030</text>
+    <text x="229" y="238" text-anchor="middle" font-size="11" fill="var(--muted)">time</text>
+    <text x="50" y="166" font-size="11" fill="var(--muted)">today</text>
+    <text x="436" y="32" font-size="12">speeds up sharply</text>
+    <text x="436" y="48" font-size="11" fill="var(--muted)">(say, AI speeds up AI research)</text>
+    <text x="436" y="86" font-size="12">keeps improving at</text>
+    <text x="436" y="102" font-size="12">about the recent pace</text>
+    <text x="436" y="134" font-size="12">slows or plateaus</text>
+    <text x="436" y="150" font-size="11" fill="var(--muted)">(data, energy, or ideas run short)</text>
+    <text x="262" y="176" text-anchor="middle" font-size="30" font-weight="600" fill="var(--accent)">?</text>
+    <text x="320" y="268" text-anchor="middle" font-size="12" fill="var(--muted)">which line? the experts disagree, and so do the forecasts</text>
+  </g>
+</svg>

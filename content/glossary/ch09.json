@@ -1,0 +1,32 @@
+[
+  {
+    "term": "plagiarism",
+    "def": "Presenting someone else's words or ideas as your own without giving credit.",
+    "example": "Copying a paragraph from a website into your essay without quotation marks or a source."
+  },
+  {
+    "term": "unauthorized assistance",
+    "def": "Getting help on schoolwork in a way the rules do not allow.",
+    "example": "Asking a chatbot to answer a take-home test the teacher marked no outside help."
+  },
+  {
+    "term": "perplexity",
+    "def": "A measure of how predictable a text is to a language model: low perplexity means the next words were easy to guess.",
+    "example": "Plain, formulaic writing tends to have lower perplexity than quirky, surprising writing."
+  },
+  {
+    "term": "false negative",
+    "def": "A result that says no when the truth is yes.",
+    "example": "A detector scoring chatbot-written text as human-written."
+  },
+  {
+    "term": "disclosure",
+    "def": "Telling your reader how you used a tool or got help, so they can judge the work fairly.",
+    "example": "A sentence at the end of an essay saying you used AI to brainstorm topics and wrote everything else yourself."
+  },
+  {
+    "term": "version history",
+    "def": "A saved record of how a document changed over time, kept by tools such as Google Docs and Word.",
+    "example": "Opening a document's history to show it grew over three days of drafts."
+  }
+]

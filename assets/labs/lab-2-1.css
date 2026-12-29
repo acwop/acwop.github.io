@@ -1,0 +1,10 @@
+.lab[data-lab="2.1"] .l21-fs { border: 0; margin: 0 0 var(--s-3); padding: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); align-items: center; }
+.lab[data-lab="2.1"] .l21-fs legend { padding: 0; margin-bottom: var(--s-2); }
+.lab[data-lab="2.1"] .l21-opt { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; cursor: pointer; }
+.lab[data-lab="2.1"] .l21-opt input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); }
+.lab[data-lab="2.1"] .l21-plot { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 0 var(--s-3); }
+.lab[data-lab="2.1"] input[type="number"], .lab[data-lab="2.1"] select { font: 400 1rem/1.5 var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--rule); padding: var(--s-2) var(--s-3); min-height: 44px; border-radius: 0; width: 6rem; }
+.lab[data-lab="2.1"] select { width: auto; }
+.lab[data-lab="2.1"] .lab-row .lab-label { margin: 0; }
+.lab[data-lab="2.1"] .l21-status { font-weight: 600; }
+.lab[data-lab="2.1"] details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }

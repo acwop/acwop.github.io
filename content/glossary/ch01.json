@@ -1,0 +1,11 @@
+[
+  { "term": "artificial intelligence", "def": "A broad label for computer systems that produce outputs such as predictions, recommendations, content, or decisions from the input they are given.", "example": "A map app suggesting the fastest route, or a chatbot answering a question." },
+  { "term": "deep learning", "def": "A kind of machine learning that uses neural networks with many layers.", "example": "The kind of model that turns a photo of your face into numbers your phone can compare." },
+  { "term": "algorithm", "def": "A step-by-step recipe a computer follows to get a result.", "example": "The steps a calculator follows to multiply two numbers." },
+  { "term": "rule-based system", "def": "A program whose behavior comes from rules that a person wrote out by hand.", "example": "A filter that rejects any email containing the exact phrase “you have won.”" },
+  { "term": "narrow AI", "def": "AI built and trained to do one task or a small set of tasks, and not much else.", "example": "A chess engine that cannot also recommend a movie." },
+  { "term": "artificial general intelligence", "def": "A hoped-for kind of AI that could learn and do a very wide range of tasks about as flexibly as a person; people disagree about what exactly would count.", "example": "A single system that could learn to cook, do your taxes, and fix a bike with no special retraining." },
+  { "term": "ai winter", "def": "A stretch of years when excitement, funding, and patience for AI research dropped sharply after promises went unmet.", "example": "The mid-1980s slump the Stanford AI100 report calls the AI winter." },
+  { "term": "transformer", "def": "The neural network design, introduced in a 2017 paper, that most modern chatbots and image generators are built on.", "example": "The “T” in GPT stands for transformer." },
+  { "term": "precision", "def": "Of everything a filter flagged, the share that really deserved flagging.", "example": "If a spam filter flags 10 emails and 8 are really spam, its precision is 80 percent." }
+]

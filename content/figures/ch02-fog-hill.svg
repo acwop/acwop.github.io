@@ -1,0 +1,42 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch02-fog-t">
+  <title id="fig-ch02-fog-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch02-fog" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.8"/>
+    </filter>
+    <marker id="ah-ch02-fog" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch02-fog)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- axes -->
+    <path d="M30 20 V270 H620" stroke="var(--muted)"/>
+    <!-- the hill (a loss bowl) -->
+    <path d="M40 50 Q320 380 600 50"/>
+    <!-- visibility circle: all the walker can see -->
+    <circle cx="68" cy="81" r="34" stroke="var(--accent)" stroke-dasharray="4 6"/>
+    <!-- steps -->
+    <path d="M72 84 L120 130" stroke="var(--accent)" marker-end="url(#ah-ch02-fog)"/>
+  </g>
+  <g fill="var(--accent)" stroke="none">
+    <circle cx="68" cy="81" r="5"/>
+    <circle cx="124" cy="134" r="5"/>
+    <circle cx="197" cy="183" r="5"/>
+    <circle cx="264" cy="208" r="5"/>
+    <circle cx="303" cy="214" r="5"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="40" y="38" font-size="11" fill="var(--muted)" letter-spacing="1">LOSS: HOW WRONG</text>
+    <text x="620" y="292" font-size="11" fill="var(--muted)" text-anchor="end" letter-spacing="1">ONE DIAL SETTING</text>
+    <text x="76" y="52" font-size="11" fill="var(--accent)" text-anchor="start" transform="translate(0 0)">start</text>
+    <text x="134" y="130" font-size="11" fill="var(--accent)">step 1</text>
+    <text x="207" y="179" font-size="11" fill="var(--accent)">step 2</text>
+    <text x="274" y="204" font-size="11" fill="var(--accent)">step 3</text>
+    <text x="318" y="236" font-size="11" fill="var(--accent)">steps get tiny</text>
+    <text x="300" y="72" font-size="12" fill="var(--muted)">in the fog you cannot see</text>
+    <text x="300" y="90" font-size="12" fill="var(--muted)">the whole hill, only the</text>
+    <text x="300" y="108" font-size="12" fill="var(--muted)">slope under your feet</text>
+    <text x="320" y="310" font-size="12" fill="var(--muted)" text-anchor="middle">Feel the slope, step downhill, repeat.</text>
+  </g>
+</svg>

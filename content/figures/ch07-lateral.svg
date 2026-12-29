@@ -1,0 +1,42 @@
+<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch07-lateral-t">
+  <title id="fig-ch07-lateral-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch07-lateral" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="73" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch07-lateral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch07-lateral)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- vertical: one tall page, arrow down -->
+    <rect x="30" y="44" width="110" height="190" rx="2"/>
+    <path d="M44 66 H126 M44 82 H116 M44 98 H126 M44 114 H100 M44 130 H126 M44 146 H110" stroke="var(--muted)"/>
+    <path d="M168 60 V216" marker-end="url(#ah-ch07-lateral)"/>
+    <!-- divider -->
+    <path d="M232 30 V256" stroke="var(--muted)" stroke-dasharray="2 7"/>
+    <!-- lateral: page then tabs to the side -->
+    <rect x="262" y="44" width="90" height="120" rx="2"/>
+    <path d="M274 66 H340 M274 82 H330 M274 98 H340 M274 114 H320" stroke="var(--muted)"/>
+    <path d="M356 70 H398" marker-end="url(#ah-ch07-lateral)" stroke="var(--accent)"/>
+    <path d="M356 104 H398" marker-end="url(#ah-ch07-lateral)" stroke="var(--accent)"/>
+    <path d="M356 138 H398" marker-end="url(#ah-ch07-lateral)" stroke="var(--accent)"/>
+    <path d="M404 54 H426 L432 62 H620 V84 H404 Z"/>
+    <path d="M404 90 H426 L432 98 H620 V120 H404 Z"/>
+    <path d="M404 126 H426 L432 134 H620 V156 H404 Z"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="30" y="30" font-size="13" font-weight="600">VERTICAL</text>
+    <text x="30" y="254" font-size="12" fill="var(--muted)">the page tells you about itself</text>
+    <text x="180" y="130" font-size="12" fill="var(--muted)">read</text>
+    <text x="180" y="146" font-size="12" fill="var(--muted)">deeper</text>
+    <text x="262" y="30" font-size="13" font-weight="600" fill="var(--accent)">LATERAL</text>
+    <text x="262" y="184" font-size="12" fill="var(--muted)">leave the page, ask the rest of the web</text>
+    <text x="440" y="78" font-size="12">who runs this site?</text>
+    <text x="440" y="114" font-size="12">what do others say?</text>
+    <text x="440" y="150" font-size="12">where did it start?</text>
+    <text x="262" y="214" font-size="12" fill="var(--muted)">new tabs are cheap. Believing</text>
+    <text x="262" y="230" font-size="12" fill="var(--muted)">the wrong thing is not.</text>
+  </g>
+</svg>

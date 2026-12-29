@@ -1,0 +1,8 @@
+[
+  { "term": "ghostwriting", "def": "Having someone or something else write the work you hand in as yours.", "example": "Pasting in an AI-written essay with only a few words changed." },
+  { "term": "learning versus performing", "def": "Performing is what you can produce right now, and learning is the lasting change in what you understand, and the two can come apart.", "example": "A copied homework answer is a good performance and no learning at all." },
+  { "term": "retrieval practice", "def": "Pulling information out of your memory, with a quiz or by recalling it, instead of looking at it again.", "example": "Closing your notes and writing down everything you remember about the Reformation." },
+  { "term": "spaced practice", "def": "Spreading study sessions over days or weeks instead of doing them in one block.", "example": "Four 30-minute sessions over two weeks instead of two hours the night before." },
+  { "term": "explain-it-back", "def": "Closing your notes and explaining a topic in your own words to find out where you stall.", "example": "Explaining photosynthesis aloud to a chatbot playing a confused classmate." },
+  { "term": "desirable difficulty", "def": "A way of studying that feels harder in the moment and helps you remember longer.", "example": "Quizzing yourself instead of rereading." }
+]

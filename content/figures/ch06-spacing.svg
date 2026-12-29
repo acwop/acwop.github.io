@@ -1,0 +1,46 @@
+<svg viewBox="0 0 640 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch06-spacing-t">
+  <title id="fig-ch06-spacing-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch06-spacing" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="64" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch06-spacing" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch06-spacing)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- timeline 1: crammed -->
+    <path d="M70 84 H590" stroke="var(--muted)"/>
+    <rect x="520" y="62" width="14" height="44" rx="1"/>
+    <rect x="538" y="62" width="14" height="44" rx="1"/>
+    <rect x="556" y="62" width="14" height="44" rx="1"/>
+    <!-- test flag -->
+    <path d="M598 40 V108"/>
+    <path d="M598 40 L624 50 L598 60" stroke="var(--accent)"/>
+    <!-- timeline 2: spaced -->
+    <path d="M70 184 H590" stroke="var(--muted)"/>
+    <rect x="76" y="162" width="14" height="44" rx="1"/>
+    <rect x="198" y="162" width="14" height="44" rx="1"/>
+    <rect x="334" y="162" width="14" height="44" rx="1"/>
+    <rect x="466" y="162" width="14" height="44" rx="1"/>
+    <rect x="560" y="162" width="14" height="44" rx="1"/>
+    <path d="M598 140 V208"/>
+    <path d="M598 140 L624 150 L598 160" stroke="var(--accent)"/>
+    <!-- gaps arrows -->
+    <path d="M96 226 H190" marker-end="url(#ah-ch06-spacing)" stroke="var(--muted)"/>
+    <path d="M218 226 H326" marker-end="url(#ah-ch06-spacing)" stroke="var(--muted)"/>
+    <path d="M354 226 H458" marker-end="url(#ah-ch06-spacing)" stroke="var(--muted)"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="70" y="40" font-size="13" font-weight="600">CRAMMING</text>
+    <text x="70" y="58" font-size="12" fill="var(--muted)">three blocks, last night</text>
+    <text x="70" y="140" font-size="13" font-weight="600" fill="var(--accent)">SPACING</text>
+    <text x="70" y="156" font-size="12" fill="var(--muted)">five blocks, widening gaps</text>
+    <text x="598" y="124" font-size="11" text-anchor="middle" fill="var(--muted)">TEST</text>
+    <text x="598" y="230" font-size="11" text-anchor="middle" fill="var(--muted)">TEST</text>
+    <text x="143" y="246" font-size="11" text-anchor="middle" fill="var(--muted)">gap</text>
+    <text x="272" y="246" font-size="11" text-anchor="middle" fill="var(--muted)">bigger gap</text>
+    <text x="406" y="246" font-size="11" text-anchor="middle" fill="var(--muted)">bigger still</text>
+  </g>
+</svg>

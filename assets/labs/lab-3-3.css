@@ -1,0 +1,24 @@
+.lab[data-lab="3.3"] .cw-note { font-size: 0.9375rem; color: var(--muted); margin: 0 0 var(--s-4); }
+.lab[data-lab="3.3"] .cw-strip { display: flex; flex-wrap: wrap; gap: 2px 3px; padding: var(--s-2); border: 2px solid var(--ink); margin: 0 0 var(--s-2); }
+.lab[data-lab="3.3"] .cw-grp { display: inline-flex; flex-wrap: wrap; gap: 2px; margin-right: 8px; }
+.lab[data-lab="3.3"] .cw-slot { width: 14px; height: 14px; border: 2px solid var(--ink); box-sizing: border-box; display: inline-block; }
+.lab[data-lab="3.3"] .cw-you { background: var(--ink); }
+.lab[data-lab="3.3"] .cw-bot { background: var(--paper); }
+.lab[data-lab="3.3"] .cw-empty { border: 1px dotted var(--rule); background: transparent; }
+.lab[data-lab="3.3"] .cw-meter { font: 600 var(--t-mono)/1.6 var(--mono); margin: 0 0 var(--s-4); }
+.lab[data-lab="3.3"] .cw-list { list-style: none; margin: 0 0 var(--s-4); padding: 0; }
+.lab[data-lab="3.3"] .cw-msg { margin: 0; padding: var(--s-2) var(--s-3); border-left: 4px solid var(--ink); border-bottom: 1px solid var(--hair); }
+.lab[data-lab="3.3"] .cw-out { border-left-style: dotted; color: var(--muted); }
+.lab[data-lab="3.3"] .cw-out .cw-text { text-decoration: line-through; }
+.lab[data-lab="3.3"] .cw-tag { display: block; font: 600 var(--t-micro)/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lab[data-lab="3.3"] .cw-text { display: block; font-size: 1rem; }
+.lab[data-lab="3.3"] .cw-empty-msg { font-style: italic; color: var(--muted); border-left-style: dotted; }
+.lab[data-lab="3.3"] .cw-custom { margin: 0 0 var(--s-4); }
+.lab[data-lab="3.3"] .cw-custom summary { cursor: pointer; font: 400 var(--t-mono)/1.5 var(--mono); min-height: 44px; display: flex; align-items: center; }
+.lab[data-lab="3.3"] .cw-custom input[type="text"] { width: 100%; }
+.lab[data-lab="3.3"] .cw-factlabel { font: 400 0.875rem/1.5 var(--mono); }
+.lab[data-lab="3.3"] .cw-answer { font-size: 1.0625rem; min-height: 1.5em; margin: 0 0 var(--s-4); padding-left: var(--s-3); border-left: 3px solid var(--accent); }
+.lab[data-lab="3.3"] .cw-answer:empty { display: none; }
+.lab[data-lab="3.3"] .cw-sayrow { flex-wrap: nowrap; align-items: stretch; }
+.lab[data-lab="3.3"] .cw-say { flex: 1 1 auto; min-width: 0; }
+.lab[data-lab="3.3"] .cw-prog { font: 600 var(--t-mono)/1.6 var(--mono); margin: 0; }

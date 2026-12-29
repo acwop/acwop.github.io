@@ -1,0 +1,7 @@
+[
+  { "term": "automation", "def": "Getting a machine or program to do a task that people used to do by hand.", "example": "A bank app that reads the amount off a photographed cheque instead of a clerk typing it in." },
+  { "term": "tacit knowledge", "def": "Know-how you pick up by doing something that is hard to write down as instructions.", "example": "Knowing by feel when bread dough has been kneaded enough." },
+  { "term": "spurious correlation", "def": "A pattern in the data that goes along with the answer by accident, so a model can use it without learning the real thing.", "example": "A photo classifier that learns “snow means wolf” because every wolf photo it saw had snow." },
+  { "term": "classifier", "def": "A model that sorts inputs into labeled groups.", "example": "A model that decides whether a photo shows a mug or a stapler." },
+  { "term": "open source", "def": "Software whose source code is published so that anyone can read it, and usually reuse or change it under a stated license.", "example": "A data analysis tool whose code lives in a public repository anyone can inspect." }
+]

@@ -1,0 +1,56 @@
+{
+  "chatbot": {
+    "term": "chatbot",
+    "def": "A program you talk to in everyday language, which answers in kind.",
+    "example": "A customer-service window on a shop’s website, or an assistant you type questions into.",
+    "chapters": [0, 3]
+  },
+  "neural network": {
+    "term": "neural network",
+    "def": "A model made of many small numeric units wired in layers, whose connection strengths are adjusted during training.",
+    "example": "The thing that lets your phone tell a cat photo from a dog photo.",
+    "chapters": [0, 2]
+  },
+  "prompt": {
+    "term": "prompt",
+    "def": "The text you give an AI to tell it what you want.",
+    "example": "“Explain photosynthesis in three sentences for a ten-year-old.”",
+    "chapters": [0, 5]
+  },
+  "hallucination": {
+    "term": "hallucination",
+    "def": "When an AI states something false or invented in a fluent, confident way.",
+    "example": "A made-up book title that sounds real, complete with a plausible author.",
+    "chapters": [3, 7]
+  },
+  "model": {
+    "term": "model",
+    "def": "The trained mathematical object that turns an input into an output, such as a question into an answer.",
+    "example": "The saved set of numbers behind a spam filter.",
+    "chapters": [1, 2, 3]
+  },
+  "token": {
+    "term": "token",
+    "def": "A chunk of text, often a word or a piece of a word, that a language model reads and writes one at a time.",
+    "example": "“unbelievable” might be split into “un,” “believ,” and “able.”",
+    "chapters": [3]
+  },
+  "training data": {
+    "term": "training data",
+    "def": "The examples a model learns from.",
+    "example": "Thousands of emails labeled “spam” or “not spam.”",
+    "chapters": [2, 8]
+  },
+  "machine learning": {
+    "term": "machine learning",
+    "def": "Building programs that learn patterns from examples instead of following only hand-written rules.",
+    "example": "A spam filter that learns from emails people marked as spam.",
+    "chapters": [1, 2]
+  },
+  "generative AI": {
+    "term": "generative AI",
+    "def": "AI that produces new content, such as text, images, audio, or code, instead of only sorting or predicting.",
+    "example": "A tool that writes a paragraph or draws a picture from a short description.",
+    "chapters": [1, 3]
+  }
+}

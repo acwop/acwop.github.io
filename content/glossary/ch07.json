@@ -1,0 +1,37 @@
+[
+  {
+    "term": "doi",
+    "def": "A permanent ID for a published paper, which you can type after doi.org/ to reach the paper.",
+    "example": "https://doi.org/10.1145/3571730 leads to a specific survey paper in ACM Computing Surveys."
+  },
+  {
+    "term": "primary source",
+    "def": "The original material a claim comes from, such as the study, the court order, or the speech itself.",
+    "example": "The court's opinion and order, instead of a news story about it."
+  },
+  {
+    "term": "sift",
+    "def": "A four-step check for online claims: Stop, Investigate the source, Find better coverage, Trace the claim to its origin.",
+    "example": "Before sharing a shocking post, you pause, look up who runs the site, and search the claim in a new tab."
+  },
+  {
+    "term": "lateral reading",
+    "def": "Leaving a page to open new tabs and see what other sources say about it, instead of judging it only by itself.",
+    "example": "Searching for a website's name to find out who runs it before you trust its articles."
+  },
+  {
+    "term": "deepfake",
+    "def": "Audio, an image, or a video made or changed by AI to show something that did not happen.",
+    "example": "A video in which a celebrity appears to recommend a product they never heard of."
+  },
+  {
+    "term": "voice cloning",
+    "def": "Software that copies how a specific person sounds so it can say new things in their voice.",
+    "example": "A scam call that sounds like your cousin but was made from a short clip posted online."
+  },
+  {
+    "term": "ai detector",
+    "def": "A tool that guesses whether a piece of text was written by AI, based on its style, and says nothing about whether the text is true.",
+    "example": "A website that gives a pasted paragraph an \"80% AI-written\" score."
+  }
+]

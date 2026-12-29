@@ -1,0 +1,16 @@
+[
+  { "term": "feature", "def": "One measurable detail about an example that a model uses as input.", "example": "For a pet photo dataset: ear pointiness, weight, or fur length." },
+  { "term": "label", "def": "The correct answer attached to a training example.", "example": "The word “cat” written next to a cat photo." },
+  { "term": "supervised learning", "def": "Learning from examples that come with the right answers attached.", "example": "Photos labeled “cat” or “dog” used to train a pet classifier." },
+  { "term": "unsupervised learning", "def": "Finding structure in data that has no answers attached, such as sorting items into groups.", "example": "Grouping songs by how they sound without anyone naming the genres first." },
+  { "term": "reinforcement learning", "def": "Learning by trying actions and getting rewards or penalties, without being shown the right move.", "example": "A game-playing program that improves by playing itself over and over and scoring wins." },
+  { "term": "test set", "def": "Examples held back from training and used afterward to check how well a model handles things it has never seen.", "example": "200 labeled photos the model never trained on, used to grade it." },
+  { "term": "inference", "def": "Using an already trained model to produce an answer for a new input.", "example": "Your phone deciding whether a new photo contains a face." },
+  { "term": "loss", "def": "A single number for how wrong a model’s answers are; training tries to make it smaller.", "example": "A loss of 0.9 early in training that falls to 0.2 later." },
+  { "term": "gradient descent", "def": "A method for training that repeatedly nudges a model’s numbers in whichever direction makes the loss smaller.", "example": "Adjusting a dial, checking whether the error dropped, and adjusting again." },
+  { "term": "overfitting", "def": "When a model fits its training examples, noise and all, so closely that it does worse on new examples.", "example": "A model that memorized the practice exam but fails the real one." },
+  { "term": "underfitting", "def": "When a model is too simple to capture the real pattern, so it does badly even on its training data.", "example": "Drawing a straight line through data that clearly curves." },
+  { "term": "weight", "def": "A number that says how much one input counts toward a neuron’s output; training adjusts weights.", "example": "A weight of 2 on “hours studied” means studying counts twice as much as a weight of 1." },
+  { "term": "layer", "def": "A group of neurons that take inputs from the previous group and pass results to the next.", "example": "A network with an input layer, a hidden layer, and an output layer." },
+  { "term": "k-nearest neighbors", "def": "A simple method that labels a new point by looking at the k closest labeled points and going with the majority.", "example": "A new dot surrounded by three cat dots and two dog dots gets called a cat when k is 5." }
+]

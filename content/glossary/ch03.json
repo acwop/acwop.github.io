@@ -1,0 +1,13 @@
+[
+  { "term": "language model", "def": "A program that, given some text, estimates which text is likely to come next.", "example": "Your phone's next-word suggestions come from a very small one." },
+  { "term": "large language model", "def": "A language model with billions of adjustable numbers, trained on huge collections of text.", "example": "The kind of model that sits inside most modern chatbots." },
+  { "term": "temperature", "def": "A setting that controls how adventurous the next-word pick is: low is predictable, high is more random.", "example": "At a low setting a model keeps choosing the most likely word; at a high one it sometimes picks a long shot." },
+  { "term": "attention", "def": "The part of a model that works out which earlier words matter most for the word it is handling now.", "example": "In “the trophy didn’t fit in the suitcase because it was too big,” attention helps connect “it” to “trophy.”" },
+  { "term": "pretraining", "def": "The first, huge stage of training, where a model learns patterns by guessing the next token in enormous piles of text.", "example": "Reading billions of web pages and books, one hidden word at a time." },
+  { "term": "parameter", "def": "One of the adjustable numbers inside a model, nudged a little during training.", "example": "GPT-3 had 175 billion of them." },
+  { "term": "fine-tuning", "def": "Extra training after pretraining that shapes how a model behaves, such as answering questions politely.", "example": "Training on hand-written examples of good answers so the model stops continuing a question with more questions." },
+  { "term": "reinforcement learning from human feedback", "def": "Training that uses people’s rankings of outputs to push a model toward answers people prefer.", "example": "Labelers rank four answers from best to worst, and the model is nudged toward the best-ranked style." },
+  { "term": "context window", "def": "The amount of text a model can look at in one go, like a fixed-size whiteboard of working memory.", "example": "In a very long chat, early messages can fall outside it and be effectively forgotten." },
+  { "term": "knowledge cutoff", "def": "The date after which a model’s training data stops, so later events are missing from what it learned.", "example": "A model with a cutoff in June cannot know about news from the following autumn unless it searches." },
+  { "term": "system prompt", "def": "Hidden instructions an app gives a model at the start of every conversation.", "example": "A line telling the model today’s date and how to format code." }
+]

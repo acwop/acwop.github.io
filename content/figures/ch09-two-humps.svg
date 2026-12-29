@@ -1,0 +1,38 @@
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch09humps-t">
+  <title id="fig-ch09humps-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch09humps" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch09humps" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch09humps)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- axis -->
+    <path d="M40 220 H610" marker-end="url(#ah-ch09humps)"/>
+    <!-- human writing hump (left), muted -->
+    <path d="M50 220 C110 220 130 90 220 90 C300 90 340 200 420 218 C450 220 470 220 500 220" stroke="var(--muted)"/>
+    <!-- AI writing hump (right), ink -->
+    <path d="M180 220 C260 218 300 190 360 120 C400 78 450 78 490 120 C530 160 560 218 600 220"/>
+    <!-- threshold line -->
+    <path d="M370 52 V228" stroke="var(--accent)" stroke-dasharray="6 6"/>
+    <!-- bracket: human flagged -->
+    <path d="M372 236 H440" stroke="var(--accent)"/>
+    <path d="M372 232 V240 M440 232 V240" stroke="var(--accent)"/>
+    <!-- bracket: AI missed -->
+    <path d="M296 236 H366" stroke="var(--accent)"/>
+    <path d="M296 232 V240 M366 232 V240" stroke="var(--accent)"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="130" y="76" text-anchor="middle" font-size="12" fill="var(--muted)">human writing</text>
+    <text x="520" y="100" text-anchor="middle" font-size="12">AI writing</text>
+    <text x="370" y="44" text-anchor="middle" font-size="11" letter-spacing="1" fill="var(--accent)">THE CUTOFF</text>
+    <text x="366" y="258" text-anchor="end" font-size="11" fill="var(--accent)">AI text missed</text>
+    <text x="376" y="258" text-anchor="start" font-size="11" fill="var(--accent)">person flagged</text>
+    <text x="40" y="244" font-size="11" fill="var(--muted)">scores low</text>
+    <text x="610" y="244" text-anchor="end" font-size="11" fill="var(--muted)">scores high</text>
+    <text x="320" y="288" text-anchor="middle" font-size="11" fill="var(--muted)">schematic: the two humps overlap, so any cutoff makes both kinds of mistakes</text>
+  </g>
+</svg>

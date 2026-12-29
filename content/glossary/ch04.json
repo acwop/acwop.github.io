@@ -1,0 +1,8 @@
+[
+  { "term": "terms of service", "def": "The legal agreement you accept to use a service, which sets rules such as minimum age and what you may do with it.", "example": "OpenAI's Terms of Use say how old you must be and whether you need a parent's permission." },
+  { "term": "privacy policy", "def": "A company's statement of what data it collects from you and what it does with it.", "example": "A privacy policy might say whether the things you type are stored, and for how long." },
+  { "term": "free tier", "def": "The no-cost version of a service, usually with limits on use or features.", "example": "A free tier might cap how many messages you can send per day." },
+  { "term": "source-grounded", "def": "Describes a tool that answers using only documents you give it and points back to the passage it used.", "example": "Upload your class notes to a source-grounded notebook and each answer links to a line in those notes." },
+  { "term": "school-managed account", "def": "An account created and controlled by your school, which can decide which tools are turned on.", "example": "A school Google Account can use Gemini Apps only if the school's administrator enables it." },
+  { "term": "parental consent", "def": "Permission from a parent or guardian that a service may require before someone under a certain age uses it.", "example": "OpenAI's terms say people under 18 need a parent's or guardian's permission." }
+]

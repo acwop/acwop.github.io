@@ -1,0 +1,14 @@
+.lab[data-lab="2.3"] .l23-grid { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(8rem, 1fr) 4rem; gap: var(--s-1) var(--s-3); align-items: center; margin-bottom: var(--s-3); }
+.lab[data-lab="2.3"] .l23-grid .lab-label { margin: 0; }
+.lab[data-lab="2.3"] .l23-grid output { font: 600 var(--t-mono)/1.2 var(--mono); }
+.lab[data-lab="2.3"] .l23-svg { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 0 var(--s-3); }
+.lab[data-lab="2.3"] .l23-verdict { font-weight: 600; margin: 0 0 var(--s-2) !important; }
+.lab[data-lab="2.3"] .l23-meter { height: 14px; border: 1px solid var(--rule); max-width: 440px; margin: 0 0 var(--s-4); }
+.lab[data-lab="2.3"] .l23-fill { height: 100%; width: 0; background: var(--ink); }
+.lab[data-lab="2.3"] .l23-loss { font: 600 var(--t-mono)/1.5 var(--mono); margin: 0 0 var(--s-3) !important; }
+.lab[data-lab="2.3"] details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+@media (max-width: 600px) {
+  .lab[data-lab="2.3"] .l23-grid { grid-template-columns: 1fr 3.5rem; }
+  .lab[data-lab="2.3"] .l23-grid .lab-label { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .lab[data-lab="2.3"] .l23-fill { transition: none; } }

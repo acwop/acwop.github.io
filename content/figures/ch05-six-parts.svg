@@ -1,0 +1,38 @@
+<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch05-six-t">
+  <title id="fig-ch05-six-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch05-six" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="23" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch05-six" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch05-six)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="20" y="14" width="360" height="38" rx="2"/>
+    <rect x="20" y="58" width="360" height="38" rx="2" stroke="var(--accent)"/>
+    <rect x="20" y="102" width="360" height="38" rx="2"/>
+    <rect x="20" y="146" width="360" height="38" rx="2"/>
+    <rect x="20" y="190" width="360" height="38" rx="2"/>
+    <rect x="20" y="234" width="360" height="38" rx="2" stroke-dasharray="6 5"/>
+    <path d="M394 143 H452" marker-end="url(#ah-ch05-six)"/>
+    <path d="M466 96 H614 Q626 96 626 108 V176 Q626 188 614 188 H540 L520 210 L524 188 H478 Q466 188 466 176 V108 Q466 96 466 96 Z"/>
+    <path d="M482 124 H610 M482 140 Q496 132 510 140 T538 140 T566 140 T610 140 M482 156 H580" stroke="var(--muted)"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="34" y="38" font-size="14" font-weight="600">ROLE</text>
+    <text x="170" y="38" font-size="12" fill="var(--muted)">who to be</text>
+    <text x="34" y="82" font-size="14" font-weight="600" fill="var(--accent)">TASK</text>
+    <text x="170" y="82" font-size="12" fill="var(--muted)">the one job (required)</text>
+    <text x="34" y="126" font-size="14" font-weight="600">CONTEXT</text>
+    <text x="170" y="126" font-size="12" fill="var(--muted)">what it cannot know</text>
+    <text x="34" y="170" font-size="14" font-weight="600">CONSTRAINTS</text>
+    <text x="170" y="170" font-size="12" fill="var(--muted)">the fences</text>
+    <text x="34" y="214" font-size="14" font-weight="600">FORMAT</text>
+    <text x="170" y="214" font-size="12" fill="var(--muted)">what the reply looks like</text>
+    <text x="34" y="258" font-size="14" font-weight="600">EXAMPLES</text>
+    <text x="170" y="258" font-size="12" fill="var(--muted)">optional: show, do not tell</text>
+    <text x="546" y="240" text-anchor="middle" font-size="12" fill="var(--muted)">the reply</text>
+  </g>
+</svg>

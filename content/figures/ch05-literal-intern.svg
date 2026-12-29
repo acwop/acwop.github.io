@@ -1,0 +1,46 @@
+<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch05-intern-t">
+  <title id="fig-ch05-intern-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch05-intern" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch05-intern" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch05-intern)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="12" y="40" width="104" height="64" rx="2"/>
+    <path d="M122 72 H150" marker-end="url(#ah-ch05-intern)"/>
+    <circle cx="178" cy="58" r="10"/>
+    <path d="M178 68 V108 M178 80 L160 96 M178 80 L196 96 M178 108 L164 136 M178 108 L192 136"/>
+    <path d="M204 90 H226" marker-end="url(#ah-ch05-intern)"/>
+    <g stroke="var(--accent)">
+      <rect x="236" y="104" width="22" height="9"/><rect x="262" y="104" width="22" height="9"/><rect x="288" y="104" width="22" height="9"/>
+      <rect x="236" y="116" width="22" height="9"/><rect x="262" y="116" width="22" height="9"/><rect x="288" y="116" width="22" height="9"/>
+      <rect x="236" y="128" width="22" height="9"/><rect x="262" y="128" width="22" height="9"/><rect x="288" y="128" width="22" height="9"/>
+      <rect x="249" y="92" width="22" height="9"/><rect x="275" y="92" width="22" height="9"/>
+    </g>
+    <path d="M322 24 V214" stroke="var(--muted)" stroke-dasharray="2 7"/>
+    <rect x="334" y="34" width="140" height="76" rx="2"/>
+    <path d="M480 72 H502" marker-end="url(#ah-ch05-intern)"/>
+    <circle cx="526" cy="58" r="10"/>
+    <path d="M526 68 V108 M526 80 L510 96 M526 80 L542 96 M526 108 L512 136 M526 108 L540 136"/>
+    <path d="M550 90 H566" marker-end="url(#ah-ch05-intern)"/>
+    <path d="M574 100 H624 V140 H574 Z M588 100 V92 Q599 82 610 92 V100"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none" text-anchor="middle">
+    <text x="64" y="68" font-size="12">get me</text>
+    <text x="64" y="85" font-size="12">something</text>
+    <text x="64" y="100" font-size="12">quick</text>
+    <text x="178" y="158" font-size="10" fill="var(--muted)">DEX</text>
+    <text x="273" y="156" font-size="13" font-weight="600" fill="var(--accent)">x 41</text>
+    <text x="404" y="56" font-size="11">2 turkey sandwiches,</text>
+    <text x="404" y="73" font-size="11">no mayo, no pickles,</text>
+    <text x="404" y="90" font-size="11">back by noon</text>
+    <text x="526" y="158" font-size="10" fill="var(--muted)">DEX</text>
+    <text x="599" y="124" font-size="11">lunch</text>
+    <text x="150" y="214" font-size="12" fill="var(--muted)">vague note: granola bars</text>
+    <text x="478" y="214" font-size="12" fill="var(--muted)">specific note: lunch</text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+[
+  { "term": "role prompt", "def": "An instruction that tells a model who to act as, such as a patient tutor or a tough editor, which shapes its voice and focus.", "example": "\"You are a patient chemistry tutor\" at the start of a prompt." },
+  { "term": "constraint", "def": "A limit you put in a prompt, such as a word count, a thing to avoid, or a rule like \"do not give the answer yet.\"", "example": "\"Maximum 150 words, and one question at a time.\"" },
+  { "term": "few-shot prompting", "def": "Putting one or more examples of the output you want inside the prompt so the model can copy the pattern.", "example": "Pasting one sample flashcard before asking for twenty more." },
+  { "term": "chain of thought", "def": "Getting a model to write out its reasoning step by step before it gives an answer.", "example": "\"Solve this one step at a time and show each step.\"" },
+  { "term": "clarifying question", "def": "A question the model asks you to fill in missing details before it answers.", "example": "\"Is this talk for or against renewable energy, and how long is it?\"" },
+  { "term": "prompt engineering", "def": "The practice of writing and testing prompts to get better replies, which is mostly clear writing plus trial and error.", "example": "Rewriting \"help with my essay\" into a prompt with a role, task, and format." }
+]

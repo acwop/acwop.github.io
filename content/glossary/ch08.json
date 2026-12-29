@@ -1,0 +1,47 @@
+[
+  {
+    "term": "algorithmic bias",
+    "def": "A pattern of unfair results from an automated system, usually because of its data, labels, design, or how it is measured.",
+    "example": "A resume screener that scores applicants lower when their resume mentions a women's club."
+  },
+  {
+    "term": "proxy variable",
+    "def": "A piece of information that stands in for something else, so removing the original does not remove its effect.",
+    "example": "A model never sees race but uses neighborhood, which is correlated with it."
+  },
+  {
+    "term": "false positive",
+    "def": "A result that says yes when the truth is no.",
+    "example": "Face-matching software saying two photos show the same person when they are two different people."
+  },
+  {
+    "term": "copyright",
+    "def": "A legal right that gives creators control over copying and sharing their original work.",
+    "example": "A novelist deciding who may publish her book."
+  },
+  {
+    "term": "fair use",
+    "def": "A US legal doctrine that allows some uses of copyrighted work without permission, decided case by case.",
+    "example": "Quoting a few lines of a book in a review."
+  },
+  {
+    "term": "data labeling",
+    "def": "Human work that tags data with the right answer, such as what is in a photo or which reply is better.",
+    "example": "Someone marking thousands of images as containing a stop sign or not."
+  },
+  {
+    "term": "content moderation",
+    "def": "Reviewing and removing harmful material, by people, software, or both.",
+    "example": "A reviewer deciding whether a flagged post breaks a platform's rules."
+  },
+  {
+    "term": "data center",
+    "def": "A large building full of computers that store data and run online services, including AI models.",
+    "example": "The warehouse of servers that answers your chatbot message."
+  },
+  {
+    "term": "emotional reliance",
+    "def": "Leaning on something, here a chatbot, for comfort or support in place of people who know you.",
+    "example": "Talking to a chatbot every night instead of telling a friend or family member how you feel."
+  }
+]

@@ -1,0 +1,709 @@
+{
+  "title": "Autocomplete With Opinions",
+  "tagline": "A rabbit hole into how AI actually works, how to use it well, and how to use it without getting yourself in trouble.",
+  "persona": "riverside",
+  "updated": "November 2026",
+  "lang": "en",
+  "base": "",
+  "baseUrl": "",
+  "repo": "https://github.com/TODO-replace/autocomplete-with-opinions",
+  "repoNote": "TODO: replace",
+  "readingWpm": 230,
+  "minutesPerLab": 4,
+  "minutesPerCheckpoint": 2,
+  "xp": {
+    "section": 10,
+    "lab": 25,
+    "q1": 10,
+    "q2": 5,
+    "chapter": 50,
+    "capstone": 300,
+    "questions": 5,
+    "pass": 4
+  },
+  "levels": [
+    [
+      "Bot-Curious",
+      0
+    ],
+    [
+      "Prompt Rookie",
+      5
+    ],
+    [
+      "Token Wrangler",
+      15
+    ],
+    [
+      "Gradient Descender",
+      30
+    ],
+    [
+      "Hallucination Hunter",
+      45
+    ],
+    [
+      "Fine-Tuned",
+      60
+    ],
+    [
+      "Human in the Loop",
+      75
+    ],
+    [
+      "Certified Skeptic",
+      90
+    ]
+  ],
+  "badges": [
+    {
+      "id": "hello-world",
+      "name": "Hello, World",
+      "hint": "Finish Chapter 0.",
+      "rule": {
+        "t": "done",
+        "n": 0
+      }
+    },
+    {
+      "id": "not-magic",
+      "name": "It’s Not Magic",
+      "hint": "Complete the Chapter 1 checkpoint.",
+      "rule": {
+        "t": "cp",
+        "n": 1
+      }
+    },
+    {
+      "id": "overfit-survivor",
+      "name": "Overfit Survivor",
+      "hint": "Complete the Overfit Lab (2.2).",
+      "rule": {
+        "t": "lab",
+        "id": "2.2"
+      }
+    },
+    {
+      "id": "token-tamer",
+      "name": "Token Tamer",
+      "hint": "Complete the Tokenizer Playground (3.1).",
+      "rule": {
+        "t": "lab",
+        "id": "3.1"
+      }
+    },
+    {
+      "id": "temperature-check",
+      "name": "Temperature Check",
+      "hint": "Complete the Next-Word Slot Machine (3.2).",
+      "rule": {
+        "t": "lab",
+        "id": "3.2"
+      }
+    },
+    {
+      "id": "prompt-surgeon",
+      "ch": 5,
+      "name": "Prompt Surgeon",
+      "hint": "Complete Prompt Surgery (5.1) with all five prompts at 5 of 6 parts or better.",
+      "rule": {
+        "t": "flag",
+        "id": "prompt-surgeon"
+      }
+    },
+    {
+      "id": "citation-needed",
+      "ch": 7,
+      "name": "Citation Needed",
+      "hint": "Find every fake reference in the Citation Detective (7.2).",
+      "rule": {
+        "t": "flag",
+        "id": "citation-needed"
+      }
+    },
+    {
+      "id": "lateral-thinker",
+      "ch": 7,
+      "name": "Lateral Thinker",
+      "hint": "Finish the Lateral Reading Walkthrough (7.3) without a wrong first move.",
+      "rule": {
+        "t": "flag",
+        "id": "lateral-thinker"
+      }
+    },
+    {
+      "id": "fair-and-square",
+      "ch": 8,
+      "name": "Fair and Square",
+      "hint": "Complete Bias Mirror (8.1).",
+      "rule": {
+        "t": "lab",
+        "id": "8.1"
+      }
+    },
+    {
+      "id": "privacy-ninja",
+      "ch": 8,
+      "name": "Privacy Ninja",
+      "hint": "Complete Redact It (8.2) with no misses.",
+      "rule": {
+        "t": "flag",
+        "id": "privacy-ninja"
+      }
+    },
+    {
+      "id": "gray-area-gymnast",
+      "name": "Gray Area Gymnast",
+      "hint": "Finish all 12 scenarios in Cheat, Fine, or It Depends (9.2).",
+      "rule": {
+        "t": "lab",
+        "id": "9.2"
+      }
+    },
+    {
+      "id": "perfect-pass",
+      "name": "Perfect Pass",
+      "hint": "Get every question right on the first try on any checkpoint.",
+      "rule": {
+        "t": "perfect"
+      }
+    },
+    {
+      "id": "side-quester",
+      "name": "Side Quester",
+      "hint": "Open every ASIDE in one chapter.",
+      "rule": {
+        "t": "asides"
+      }
+    },
+    {
+      "id": "completionist",
+      "name": "Completionist",
+      "hint": "Complete every lab.",
+      "rule": {
+        "t": "alllabs"
+      }
+    },
+    {
+      "id": "full-stack-human",
+      "name": "Full-Stack Human",
+      "hint": "Complete all chapters.",
+      "rule": {
+        "t": "allchapters"
+      }
+    },
+    {
+      "id": "teach-it-back",
+      "name": "Teach It Back",
+      "hint": "Complete the capstone.",
+      "rule": {
+        "t": "lab",
+        "id": "10.1"
+      }
+    },
+    {
+      "id": "ctrl-f-champion",
+      "name": "Ctrl+F Champion",
+      "hint": "Find the hidden joke.",
+      "hidden": true,
+      "rule": {
+        "t": "flag",
+        "id": "joke"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "n": 1,
+      "title": "What AI Actually Is"
+    },
+    {
+      "n": 2,
+      "title": "Using It Well"
+    },
+    {
+      "n": 3,
+      "title": "Using It Right"
+    }
+  ],
+  "pages": {
+    "progress": {
+      "title": "Trophy Case",
+      "path": "progress/",
+      "blurb": "Your level, XP, badges, and a per-chapter progress table. Export, import, or reset your progress here. Everything stays on this device."
+    },
+    "glossary": {
+      "title": "Glossary",
+      "path": "glossary/",
+      "blurb": "About 60 plain-English definitions, searchable, each with an example and links to the chapters that use it."
+    },
+    "for-teachers": {
+      "title": "For teachers and parents",
+      "path": "for-teachers/",
+      "blurb": "Pacing for a 4-week or 8-week unit, standards alignment, discussion questions, privacy notes, and how to adapt the AI-use ladder to a classroom policy."
+    },
+    "sources": {
+      "title": "Sources",
+      "path": "sources/",
+      "blurb": "Every source, by chapter, with access dates, plus the honest account of how this site was made."
+    },
+    "reference": {
+      "title": "Reference Page",
+      "path": "reference/",
+      "blurb": "Team details, project documents, and every source used on this site, cited in MLA style."
+    }
+  },
+  "chapters": [
+    {
+      "n": 0,
+      "slug": "",
+      "file": "00-intro.md",
+      "title": "Intro",
+      "bar": "Intro",
+      "part": 0,
+      "words": 700,
+      "summary": "What this site is, how to read it, and how the XP thing works.",
+      "after": "say what is on this site, move around it, and explain how XP works."
+    },
+    {
+      "n": 1,
+      "slug": "what-is-ai",
+      "title": "What Even Is AI?",
+      "bar": "What's AI",
+      "part": 1,
+      "words": 1800,
+      "summary": "Definitions in plain English, a short history, and a tour of the AI you already use.",
+      "after": "explain how AI, machine learning, and generative AI relate, and tell learned behavior from hand-written rules.",
+      "outline": [
+        "Intro",
+        "AI, ML, Deep Learning, Gen AI: the nesting dolls",
+        {
+          "t": "Rules vs. learning",
+          "labs": [
+            [
+              "1.1",
+              "Rules vs Learning"
+            ]
+          ]
+        },
+        "A very short history (with fewer dates than your history teacher would use)",
+        "Narrow vs. general: what AI can and cannot do today",
+        {
+          "t": "AI you already use before breakfast",
+          "labs": [
+            [
+              "1.2",
+              "AI or Not AI?"
+            ]
+          ]
+        },
+        "Aside: why “AI” is partly a marketing word"
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "how-machines-learn",
+      "title": "How Machines Learn",
+      "bar": "Learning",
+      "part": 1,
+      "words": 2300,
+      "summary": "Data, training, loss, overfitting, and neural networks, with no scary math.",
+      "after": "describe how a model learns from data and why it can memorize instead of understand.",
+      "outline": [
+        "Intro",
+        "Data is the whole game",
+        "Training vs. inference",
+        {
+          "t": "Three ways to learn",
+          "sub": [
+            "Supervised",
+            "Unsupervised",
+            "Reinforcement"
+          ],
+          "labs": [
+            [
+              "2.1",
+              "Train a Pet Classifier"
+            ]
+          ]
+        },
+        "Loss, gradient descent, and walking downhill in fog",
+        {
+          "t": "Overfitting: when the model memorizes the test answers",
+          "labs": [
+            [
+              "2.2",
+              "The Overfit Lab"
+            ]
+          ]
+        },
+        {
+          "t": "Neural networks without the scary math",
+          "labs": [
+            [
+              "2.3",
+              "Neuron Dials"
+            ]
+          ]
+        },
+        "Aside: why “deep” just means “many layers”"
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "how-chatbots-work",
+      "title": "How Chatbots Actually Work",
+      "bar": "Chatbots",
+      "part": 1,
+      "words": 2400,
+      "summary": "Tokens, next-word prediction, context windows, and why chatbots hallucinate.",
+      "after": "explain how a chatbot turns your question into an answer, and why it sometimes makes things up.",
+      "outline": [
+        "Intro",
+        "Chatbots are autocomplete with a very large reading list",
+        {
+          "t": "Tokens: how text becomes numbers",
+          "labs": [
+            [
+              "3.1",
+              "Tokenizer Playground"
+            ]
+          ]
+        },
+        {
+          "t": "Next-token prediction",
+          "labs": [
+            [
+              "3.2",
+              "The Next-Word Slot Machine"
+            ]
+          ]
+        },
+        "Attention, in one metaphor",
+        "Pretraining, fine-tuning, and getting trained to be polite",
+        {
+          "t": "Context windows: the chatbot’s short-term memory",
+          "labs": [
+            [
+              "3.3",
+              "Context Window Jenga"
+            ]
+          ]
+        },
+        "Knowledge cutoffs, search, and tools",
+        "Why hallucinations happen (and why they sound so confident)",
+        "Aside: “the model” vs. “the product”"
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "the-toolbox",
+      "title": "The Toolbox",
+      "bar": "Toolbox",
+      "part": 2,
+      "words": 1800,
+      "summary": "A job-first map of AI tools, plus a five-question test for picking one.",
+      "after": "pick the right kind of tool for a job and decide whether it is safe and allowed for school.",
+      "outline": [
+        "Intro",
+        {
+          "t": "Sorting tools by what you are trying to do",
+          "sub": [
+            "Chat assistants",
+            "Search and research tools",
+            "Writing and feedback tools",
+            "Coding helpers",
+            "Image, audio, and video generators",
+            "Study tools (flashcards, tutors, notes)",
+            "Math and science helpers",
+            "Translation and accessibility tools"
+          ]
+        },
+        {
+          "t": "How to pick: a five-question test",
+          "labs": [
+            [
+              "4.1",
+              "Pick Your Tool"
+            ]
+          ]
+        },
+        "The boring but important stuff: accounts, age limits, privacy, cost",
+        "Your school’s tools vs. the ones you find on your own",
+        {
+          "t": "Tool report card",
+          "labs": [
+            [
+              "4.2",
+              "Tool Report Card"
+            ]
+          ]
+        },
+        "Aside: the tool landscape changes monthly"
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "prompting",
+      "title": "Prompting Like You Mean It",
+      "bar": "Prompts",
+      "part": 2,
+      "words": 2300,
+      "summary": "How to write prompts that work: six parts, examples, iteration, and a starter library.",
+      "after": "write a clear prompt in six parts and improve a weak reply by iterating.",
+      "outline": [
+        "Intro",
+        "A prompt is a very specific email to a very literal intern",
+        {
+          "t": "The six parts of a good prompt: role, task, context, constraints, format, examples",
+          "labs": [
+            [
+              "5.1",
+              "Prompt Surgery"
+            ]
+          ]
+        },
+        "Show, don’t tell: examples beat adjectives",
+        "Ask for the thinking, not just the answer",
+        "Make it ask you questions first",
+        {
+          "t": "Iterating: the reply is a draft, not a verdict",
+          "labs": [
+            [
+              "5.2",
+              "Prompt Ping-Pong"
+            ]
+          ]
+        },
+        "Prompts for learning: the tutor, the critic, the quizzer, the explainer",
+        "Prompts that backfire (and what to do instead)",
+        {
+          "t": "A starter prompt library (copy, tweak, use)",
+          "labs": [
+            [
+              "5.3",
+              "Build Your Own Prompt Card"
+            ]
+          ]
+        },
+        "Aside: “prompt engineering” is mostly just clear writing"
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "study-partner",
+      "title": "AI as Study Partner, Not Ghostwriter",
+      "bar": "Study",
+      "part": 2,
+      "words": 2000,
+      "summary": "Using AI to learn instead of to dodge learning: workflows, logs, and plans.",
+      "after": "build a study workflow where AI helps you learn without doing the learning for you.",
+      "outline": [
+        "Intro",
+        "The “AI use ladder”: from “no way” to “full collaboration”",
+        "Research: getting oriented without getting fooled",
+        "Essays: brainstorm, outline, critique (never “write it for me”)",
+        "Math and science: check your work, then check the checker",
+        {
+          "t": "Studying: quizzes, spaced repetition, explain-it-back",
+          "labs": [
+            [
+              "6.1",
+              "Workflow Builder"
+            ]
+          ]
+        },
+        "Coding projects: learn the thing, not just paste the thing",
+        "Languages: the patient conversation partner",
+        {
+          "t": "Keeping a log of how you used it",
+          "labs": [
+            [
+              "6.2",
+              "Study Plan Builder"
+            ]
+          ]
+        },
+        "Aside: learning requires struggling a little"
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "truth-and-fakes",
+      "title": "Truth and Fakes",
+      "bar": "Truth",
+      "part": 3,
+      "words": 2200,
+      "summary": "Hallucinations, fake citations, deepfakes, and the habits that catch them.",
+      "after": "check an AI’s claims in under three minutes and spot fake citations and deepfakes.",
+      "outline": [
+        "Intro",
+        {
+          "t": "Confidently wrong: hallucinations in the wild",
+          "labs": [
+            [
+              "7.1",
+              "Spot the Hallucination"
+            ]
+          ]
+        },
+        {
+          "t": "Fake citations and how to catch them",
+          "labs": [
+            [
+              "7.2",
+              "Citation Detective"
+            ]
+          ]
+        },
+        "The SIFT method (Stop, Investigate the source, Find better coverage, Trace the claim)",
+        {
+          "t": "Lateral reading: leave the page to check the page",
+          "labs": [
+            [
+              "7.3",
+              "Lateral Reading Walkthrough"
+            ]
+          ]
+        },
+        "Deepfakes, voice clones, and “that can’t be real”",
+        "When to trust it, when to verify, when to skip it",
+        "Aside: “AI detectors” are not truth detectors"
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "fairness-and-privacy",
+      "title": "Fairness, Privacy, and the Real-World Costs",
+      "bar": "Fairness",
+      "part": 3,
+      "words": 2400,
+      "summary": "Bias, privacy, copyright, hidden labor, energy use, and why chatbots aren’t therapists.",
+      "after": "recognize bias, protect your privacy, and talk about AI’s costs without the hot takes.",
+      "outline": [
+        "Intro",
+        {
+          "t": "Bias: how a fair-looking model gets unfair",
+          "labs": [
+            [
+              "8.1",
+              "Bias Mirror"
+            ]
+          ]
+        },
+        "Real cases, carefully described",
+        {
+          "t": "Privacy: what not to paste into a chatbot",
+          "labs": [
+            [
+              "8.2",
+              "Redact It"
+            ]
+          ]
+        },
+        "Whose work trained these things? (copyright and creators: the actual debate)",
+        "The people behind the curtain (data labeling and content moderation work)",
+        {
+          "t": "The energy and water question (with ranges, not hot takes)",
+          "labs": [
+            [
+              "8.3",
+              "The Footprint Reality Check"
+            ]
+          ]
+        },
+        "Chatbots are not your friends or your therapist",
+        "Aside: “responsible AI” vs. “AI ethics” vs. “AI safety”"
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "playing-fair",
+      "title": "Playing Fair",
+      "bar": "Honesty",
+      "part": 3,
+      "words": 2000,
+      "summary": "Where assistance ends and cheating begins, and how to disclose, cite, and handle an accusation.",
+      "after": "use AI honestly in school: ask, disclose, cite, and respond if you are ever accused.",
+      "outline": [
+        "Intro",
+        "Plagiarism, assistance, and the big gray middle",
+        "Your school’s rules (and what to do when there aren’t any)",
+        "Disclosure: how to say you used AI",
+        "Citing AI in MLA, APA, and Chicago (as of the latest guidance)",
+        {
+          "t": "AI detectors: why they can wrongly accuse people",
+          "labs": [
+            [
+              "9.1",
+              "Detector Roulette"
+            ]
+          ]
+        },
+        "What to do if you are accused",
+        {
+          "t": "The “explain it to my teacher” test",
+          "labs": [
+            [
+              "9.2",
+              "Cheat, Fine, or It Depends"
+            ]
+          ]
+        },
+        "Beyond school: work, college applications, and your future self",
+        {
+          "t": "Writing your own AI use statement",
+          "labs": [
+            [
+              "9.3",
+              "Write Your AI Use Statement"
+            ]
+          ]
+        },
+        "Aside: honest mistakes vs. dishonest shortcuts"
+      ]
+    },
+    {
+      "n": 10,
+      "slug": "epilogue",
+      "title": "Epilogue and Boss Fight",
+      "bar": "Finale",
+      "part": 0,
+      "words": 1200,
+      "checkpoint": false,
+      "summary": "Where this is going, what stays valuable, and a boss fight.",
+      "after": "write your own AI charter and explain how a chatbot works to a ten-year-old.",
+      "outline": [
+        "Intro",
+        "Where AI is going (and why nobody knows)",
+        "Careers: what changes, what probably does not",
+        "Build something: no-code ML in an afternoon",
+        {
+          "t": "Boss Fight: Your Personal AI Charter",
+          "labs": [
+            [
+              "10.1",
+              "Capstone: Boss Fight",
+              300
+            ]
+          ]
+        },
+        "Bonus: Common myths, ranked by how often I hear them",
+        "Bonus: Tidbits",
+        "Bonus: Keep learning",
+        "Acknowledgements"
+      ]
+    }
+  ],
+  "teamId": "12345-6",
+  "documents": [
+    {
+      "label": "PDF of the SCC",
+      "file": "SCC.pdf"
+    },
+    {
+      "label": "PDF of Resources and AI reflection form",
+      "file": "Resources-and-AI-Reflection-Form.pdf"
+    }
+  ]
+}

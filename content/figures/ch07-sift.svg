@@ -1,0 +1,38 @@
+<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch07-sift-t">
+  <title id="fig-ch07-sift-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch07-sift" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="71" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+    <marker id="ah-ch07-sift" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch07-sift)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="150" width="136" height="70" rx="2"/>
+    <rect x="176" y="110" width="136" height="110" rx="2"/>
+    <rect x="336" y="70" width="136" height="150" rx="2"/>
+    <rect x="496" y="30" width="128" height="190" rx="2" stroke="var(--accent)"/>
+    <path d="M152 186 H168" marker-end="url(#ah-ch07-sift)"/>
+    <path d="M312 166 H328" marker-end="url(#ah-ch07-sift)"/>
+    <path d="M472 146 H488" marker-end="url(#ah-ch07-sift)"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none">
+    <text x="84" y="212" font-size="12" text-anchor="middle" fill="var(--muted)">pause first</text>
+    <text x="244" y="144" font-size="26" font-weight="600" text-anchor="middle">I</text>
+    <text x="244" y="172" font-size="12" text-anchor="middle">Investigate</text>
+    <text x="244" y="188" font-size="12" text-anchor="middle">the source</text>
+    <text x="244" y="212" font-size="12" text-anchor="middle" fill="var(--muted)">who is this?</text>
+    <text x="404" y="104" font-size="26" font-weight="600" text-anchor="middle">F</text>
+    <text x="404" y="132" font-size="12" text-anchor="middle">Find better</text>
+    <text x="404" y="148" font-size="12" text-anchor="middle">coverage</text>
+    <text x="404" y="212" font-size="12" text-anchor="middle" fill="var(--muted)">who else says so?</text>
+    <text x="560" y="64" font-size="26" font-weight="600" text-anchor="middle" fill="var(--accent)">T</text>
+    <text x="560" y="92" font-size="12" text-anchor="middle">Trace the claim</text>
+    <text x="560" y="108" font-size="12" text-anchor="middle">to its origin</text>
+    <text x="560" y="212" font-size="12" text-anchor="middle" fill="var(--muted)">what got cut off?</text>
+    <text x="84" y="178" font-size="26" font-weight="600" text-anchor="middle">S</text>
+    <text x="84" y="196" font-size="12" text-anchor="middle">Stop</text>
+  </g>
+</svg>

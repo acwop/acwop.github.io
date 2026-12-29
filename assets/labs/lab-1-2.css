@@ -1,0 +1,9 @@
+.lab[data-lab="1.2"] .l12-item { border: 0; border-top: 1px solid var(--hair); margin: 0; padding: var(--s-3) 0; min-width: 0; }
+.lab[data-lab="1.2"] .l12-item legend { padding: 0; font-weight: 600; }
+.lab[data-lab="1.2"] .l12-opts { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin-top: var(--s-2); }
+.lab[data-lab="1.2"] .l12-opt { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; cursor: pointer; }
+.lab[data-lab="1.2"] .l12-opt input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); }
+.lab[data-lab="1.2"] .l12-fb { margin: var(--s-2) 0 0 !important; padding-left: var(--s-3); border-left: 3px solid var(--rule); font-size: 0.9375rem; }
+.lab[data-lab="1.2"] .l12-fb.l12-good { border-left-color: var(--ok); }
+.lab[data-lab="1.2"] .l12-fb.l12-bad { border-left-color: var(--accent); }
+.lab[data-lab="1.2"] .l12-fb[hidden] { display: none; }

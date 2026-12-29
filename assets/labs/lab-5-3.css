@@ -1,0 +1,7 @@
+.lab[data-lab="5.3"] .p53-field { flex: 1 1 15rem; min-width: 0; }
+.lab[data-lab="5.3"] .p53-field select, .lab[data-lab="5.3"] .p53-field input, .lab[data-lab="5.3"] .p53-field textarea { width: 100%; }
+.lab[data-lab="5.3"] .p53-checks { border: 0; border-top: 1px solid var(--hair); margin: var(--s-3) 0; padding: var(--s-3) 0 0; min-width: 0; }
+.lab[data-lab="5.3"] .p53-checks legend { padding: 0; }
+.lab[data-lab="5.3"] .p53-check { display: flex; align-items: center; gap: var(--s-2); min-height: 44px; cursor: pointer; }
+.lab[data-lab="5.3"] .p53-check input { width: 1.25rem; height: 1.25rem; margin: 0; flex: none; }
+.lab[data-lab="5.3"] #p53-out { font: 400 var(--t-mono)/1.6 var(--mono); background: var(--tint); margin-bottom: var(--s-3); }

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ch01-rules-t">
+  <title id="fig-ch01-rules-t">__ALT__</title>
+  <defs>
+    <filter id="wobble-ch01-rules" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="23" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.8"/>
+    </filter>
+    <marker id="ah-ch01-rules" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g filter="url(#wobble-ch01-rules)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- row 1: rules -->
+    <rect x="16" y="40" width="170" height="64" rx="3"/>
+    <path d="M190 72 H236" marker-end="url(#ah-ch01-rules)"/>
+    <rect x="242" y="40" width="150" height="64" rx="3"/>
+    <path d="M396 72 H442" marker-end="url(#ah-ch01-rules)"/>
+    <rect x="448" y="40" width="176" height="64" rx="3"/>
+    <!-- row 2: learning -->
+    <rect x="16" y="176" width="170" height="64" rx="3"/>
+    <path d="M190 208 H236" marker-end="url(#ah-ch01-rules)"/>
+    <rect x="242" y="176" width="150" height="64" rx="3" stroke="var(--accent)"/>
+    <path d="M396 208 H442" marker-end="url(#ah-ch01-rules)"/>
+    <rect x="448" y="176" width="176" height="64" rx="3"/>
+  </g>
+  <g font-family="var(--mono)" fill="currentColor" stroke="none" text-anchor="middle">
+    <text x="16" y="24" font-size="12" font-weight="600" letter-spacing="1" text-anchor="start">HAND-WRITTEN RULES</text>
+    <text x="101" y="68" font-size="12">a person writes</text>
+    <text x="101" y="86" font-size="12">the rules</text>
+    <text x="317" y="68" font-size="12">program applies</text>
+    <text x="317" y="86" font-size="12">the rules</text>
+    <text x="536" y="68" font-size="12">email in,</text>
+    <text x="536" y="86" font-size="12">verdict out</text>
+    <text x="16" y="160" font-size="12" font-weight="600" letter-spacing="1" text-anchor="start" fill="var(--accent)">LEARNED PATTERNS</text>
+    <text x="101" y="204" font-size="12">many emails, each</text>
+    <text x="101" y="222" font-size="12">marked spam or not</text>
+    <text x="317" y="204" font-size="12">learning finds</text>
+    <text x="317" y="222" font-size="12">the patterns</text>
+    <text x="536" y="204" font-size="12">email in,</text>
+    <text x="536" y="222" font-size="12">verdict out</text>
+    <text x="320" y="276" font-size="12" fill="var(--muted)">Same job. The difference is who wrote the logic.</text>
+  </g>
+</svg>
