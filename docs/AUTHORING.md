@@ -6,7 +6,7 @@ Read this fully, then read `DESIGN.md`, `README.md`, and `content/chapters/00-in
 
 *Autocomplete With Opinions*: a free, long-form, interactive learning site that teaches grades 9-12 how AI works, how to use it well, and how to use it honestly. Reference model for structure and tone: cpu.land (chapters, a contents sidebar, a narrow reading column, a funny, honest narrator, labeled tangents, recaps). Copy the structure, never its words, art, code, or colors. Audience: curious, smart, mixed experience, no calculus, no required code.
 
-Narrator: the byline reads "riverside"; chapters are written in first person. Today is **2026-11-17**. The current "as of" month is **November 2026**.
+Narrator: there is no byline; chapters are written in first person. Today is **2026-11-17**. The current "as of" month is **November 2026**.
 
 ## Files you own and files you must not touch
 

@@ -125,7 +125,7 @@ You might think the chatbot remembers your chat like a friend does. It is closer
 
 What the model can look at in one turn is the [[context window]]. That documentation calls it a "working memory," distinct from training data. Picture a whiteboard of fixed size that the model rereads in full every time it answers. When it fills, something has to go. The same page says chat apps can drop the oldest material first, and other tools summarize old parts instead.
 
-How big is the board? That changes fast. As of November 2026, Anthropic's model overview lists windows from 200 thousand to 1 million tokens, depending on the model, and says a million tokens is roughly 555 thousand words on its current tokenizer. Other companies list their own numbers. The lab uses a *toy* window of 60 words; the principle works at any size.
+How big is the board? That changes fast. As of December 2026, Anthropic's model overview lists a 1 million token window for each of its latest models, while some older models it still lists have 200 thousand. Other companies list their own numbers. The lab uses a *toy* window of 60 words; the principle works at any size.
 
 Even when your chat fits, long chats drift. Anthropic's documentation says accuracy and recall degrade as text grows, calling it "context rot." A research paper found that models often fail to use relevant information in the *middle* of a long input, doing better at the start or end, even models built for long inputs. The practical lesson is boring and useful: restate important instructions, paste needed facts again, and start a fresh chat when the topic changes.
 
@@ -143,7 +143,7 @@ The takeaway: if something matters, say it again, near the end, in plain words.
 
 ## Knowledge cutoffs, search, and tools
 
-Pretraining stops somewhere, and anything later is not in the model's numbers. That date is the [[knowledge cutoff]]. Developers publish it, sometimes as two dates: the whole range of data used, and when knowledge is "most extensive and reliable." As of November 2026, Anthropic's model overview lists June 2026 for both dates on all its current models, about five months before this chapter. The same page promises some of them stay available until at least the fall of 2027, when the gap will exceed a year. (Examples as of November 2026; every developer publishes its own.)
+Pretraining stops somewhere, and anything later is not in the model's numbers. That date is the [[knowledge cutoff]]. Developers publish it, sometimes as two dates: the whole range of data used, and when knowledge is "most extensive and reliable." As of December 2026, Anthropic's model overview lists a reliable knowledge cutoff of June 2026 for Claude Fable 5.2 and Haiku 5.5, and October 2026 for Claude Opus 5.6 and Sonnet 5.6. Fable 5.2 is listed as available until at least November 9, 2027, when its June 2026 cutoff will be well over a year old. (Examples as of December 2026; every developer publishes its own.)
 
 Three add-ons change what a chatbot can do.
 

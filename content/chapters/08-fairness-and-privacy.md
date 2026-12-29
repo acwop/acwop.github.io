@@ -102,10 +102,10 @@ The strongest version of each side, as I understand it:
 
 Where things stand as of November 2026, and this moves fast:
 
-- **Bartz v. Anthropic.** In June 2025, a federal judge ruled that training on lawfully purchased books was fair use, but that building a central library of pirated copies was not. The case settled for $1.5 billion, with final court approval on July 20, 2026, reported as about $3,000 per book across hundreds of thousands of books. Because it settled, no appeals court reviewed the fair-use reasoning.
+- **Bartz v. Anthropic.** In June 2025, a federal judge ruled that training on lawfully purchased books was fair use, but that building a central library of pirated copies was not. The case settled for $1.5 billion, with final court approval on July 20, 2026, estimated at about $3,000 per work, before fees and costs, across 482,460 works. Because it settled, no appeals court reviewed the fair-use reasoning.
 - **Kadrey v. Meta.** Another federal judge, in the same month, found fair use for Meta's training on the record in that case. He rejected the human-learning comparison and suggested that a better record of market harm might change the result in another case.
 - **Thomson Reuters v. ROSS.** On September 29, 2026, a federal appeals court affirmed that an AI company's copying of Westlaw headnotes to train a legal search tool was not fair use. It was decided by an appeals court, but the court stressed that the tool was not generative, so it does not decide whether training a chatbot is fair use.
-- **New York Times v. OpenAI and Microsoft.** The case is in federal court in New York. Both sides had filed requests for a fair use ruling by September 2026, and one case tracker, last reviewed on November 16, 2026, said no ruling had been issued.
+- **New York Times v. OpenAI and Microsoft.** The case is in federal court in New York. Both sides had filed requests for a fair use ruling by September 2026, and one case tracker, last reviewed on December 20, 2026, said no ruling had been issued.
 - **The Copyright Office.** In May 2025 it released a pre-publication version of its report on training and says a final version will follow. It is the agency's analysis, not a court ruling or a law.
 
 The honest summary: no appeals court has yet decided whether training a generative AI model on copyrighted works is fair use, and trial judges have reasoned differently. Separately, "legal" and "right" are different questions: a court can allow something that many creators think should not be allowed, or the reverse. All of this may have changed by the time you read it.
@@ -170,7 +170,7 @@ If you do use a chatbot to think out loud, treat it like a notebook that talks b
 
 You will see these three phrases used as if they meant the same thing. They overlap, and different people use them differently, so here is my rough sketch, not an official definition. "AI ethics" usually asks the moral questions: what is fair, who gets hurt, who decides. "Responsible AI" usually means the practices organizations adopt to take those questions seriously: testing for bias, documenting limits, keeping humans in the loop. "AI safety" usually means preventing harm from AI systems, and it stretches from everyday failures to, in some people's usage, risks from far more powerful systems that researchers disagree about.
 
-NIST, the US standards agency, prefers the word "trustworthy" in its AI Risk Management Framework (January 2023, voluntary), and its page said as of November 2026 that the framework is being revised. The practical tip: when someone uses one of these phrases, ask what they mean by it.
+NIST, the US standards agency, prefers the word "trustworthy" in its AI Risk Management Framework (January 2023, voluntary), and in December 2026 released a draft version 2.0 under a new name, the Super Intelligence Risk Management Framework, open for public comment until February 8, 2027. The practical tip: when someone uses one of these phrases, ask what they mean by it.
 
 ## Recap
 

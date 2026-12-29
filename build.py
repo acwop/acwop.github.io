@@ -112,7 +112,7 @@ def subst(text):
     vars_ = {
         "xp_section": XP["section"], "xp_lab": XP["lab"], "xp_q1": XP["q1"], "xp_q2": XP["q2"],
         "xp_chapter": XP["chapter"], "xp_capstone": XP["capstone"], "pass": XP["pass"],
-        "questions": XP["questions"], "persona": SITE["persona"],
+        "questions": XP["questions"],
     }
     return re.sub(r"\{\{(\w+)\}\}", lambda m: str(vars_.get(m.group(1), m.group(0))), text)
 
@@ -657,7 +657,7 @@ def chapter_page(c):
         opener = (
             f'<header class="opener"><p class="eyebrow">Chapter 0: Intro</p><h1>{esc(SITE["title"])}</h1>'
             f'<p class="subtitle">{esc(SITE["tagline"])}</p>'
-            f'<p class="byline"><span>Written by {SITE["persona"]}</span> \u00b7 <span>Updated {SITE["updated"]}</span> \u00b7 '
+            f'<p class="byline"><span>Updated {SITE["updated"]}</span> \u00b7 '
             f'<span>~{total_min} min total</span></p></header>'
         )
         title = f'{SITE["title"]}: how AI actually works'
